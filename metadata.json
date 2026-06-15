@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Gaming",
+  "description": "Premium AAA next-generation gaming platform featuring 3D interactive experiences, live tournaments, active leaderboards, and a global community hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
